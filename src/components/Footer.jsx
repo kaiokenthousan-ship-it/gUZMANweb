@@ -4,7 +4,7 @@ const socials = [
   { id: 1, label: 'GitHub', href: profile.links.github },
   { id: 2, label: 'LinkedIn', href: profile.links.linkedin },
   { id: 3, label: 'Email', href: profile.links.email },
-]
+].filter(({ href }) => href)
 
 export default function Footer() {
   return (

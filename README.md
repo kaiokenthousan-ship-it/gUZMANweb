@@ -2,6 +2,14 @@
 
 React + Vite + Tailwind CSS single page application, deployed on GitHub Pages.
 
+## Live site
+
+https://kaiokenthousan-ship-it.github.io/gUZMANweb/
+
+## Repository
+
+https://github.com/kaiokenthousan-ship-it/gUZMANweb
+
 ## Features
 - Responsive navbar with mobile menu toggle
 - Persistent dark / light mode (useState + useEffect + localStorage)

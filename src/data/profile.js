@@ -1,6 +1,5 @@
-// ✏️ EDIT THIS FILE: all personal info lives here.
 export const profile = {
-  name: 'Your Name Guzman',
+  name: 'Jemz Guzman',
   role: 'Aspiring Full-Stack Web & Mobile Developer',
   track: 'BS Information Technology',
   tagline: 'I build clean, responsive, user-centered apps with React, Tailwind and Flutter.',
@@ -9,11 +8,11 @@ export const profile = {
     'I am an IT student who enjoys turning ideas into usable interfaces. I started with static HTML and Bootstrap, then moved to React and Tailwind CSS to build faster, more reusable UIs.',
     'Outside web development, I work on mobile apps with Flutter, tinker with Arduino and embedded systems, and design databases in MySQL.',
   ],
-  github: 'YOUR_USERNAME', // your GitHub username (used by the live repos section)
+  github: 'kaiokenthousan-ship-it',
   links: {
-    github: 'https://github.com/YOUR_USERNAME',
-    linkedin: 'https://www.linkedin.com/in/YOUR_USERNAME',
-    email: 'mailto:your.email@example.com',
+    github: 'https://github.com/kaiokenthousan-ship-it',
+    linkedin: '',
+    email: '',
   },
 }
 
@@ -36,11 +35,10 @@ export const skills = [
 ]
 
 export const experience = [
-  { id: 1, title: 'BSIT Student', place: 'Your University', period: '2023 – Present', detail: 'Coursework in web programming, mobile programming, databases and embedded systems.' },
+  { id: 1, title: 'BSIT Student', place: 'Information Technology program', period: '2023 – Present', detail: 'Coursework in web programming, mobile programming, databases and embedded systems.' },
   { id: 2, title: 'Group Case Study: Azure Cost Management', place: 'School project', period: '2026', detail: 'Compared on-prem vs. Azure migration costs; wrote the executive summary and recommendations.' },
 ]
 
-// ✏️ Replace the `repo` / `live` URLs with your real links.
 export const projects = [
   {
     id: 1,
@@ -48,8 +46,8 @@ export const projects = [
     category: 'Web',
     description: 'A user-centered wellness site rebuilt from a static USERDES prototype into reusable React components styled with Tailwind CSS.',
     tags: ['React', 'Vite', 'Tailwind'],
-    repo: 'https://github.com/YOUR_USERNAME/mind-melt',
-    live: '',
+    repo: 'https://github.com/kaiokenthousan-ship-it/RoworkedUserdes',
+    live: 'https://kaiokenthousan-ship-it.github.io/RoworkedUserdes/',
   },
   {
     id: 2,
@@ -57,7 +55,7 @@ export const projects = [
     category: 'Web',
     description: 'The original USERDES wireframe-to-site build using 7+ Bootstrap components with a responsive layout.',
     tags: ['HTML', 'CSS', 'Bootstrap'],
-    repo: 'https://github.com/YOUR_USERNAME/mind-melt-bootstrap',
+    repo: 'https://github.com/kaiokenthousan-ship-it/Mind-Melt',
     live: '',
   },
   {
@@ -66,7 +64,7 @@ export const projects = [
     category: 'Mobile',
     description: 'Flutter profile screen with a Stack header, a validated Form, and an AlertDialog on submit.',
     tags: ['Flutter', 'Dart', 'Forms'],
-    repo: 'https://github.com/YOUR_USERNAME/simple-profile-app',
+    repo: '',
     live: '',
   },
   {
@@ -75,7 +73,7 @@ export const projects = [
     category: 'Mobile',
     description: 'A collection of screens showcasing eight Flutter button types plus Row and Column layouts.',
     tags: ['Flutter', 'Dart', 'Layout'],
-    repo: 'https://github.com/YOUR_USERNAME/flutter-buttons',
+    repo: '',
     live: '',
   },
   {
@@ -84,7 +82,7 @@ export const projects = [
     category: 'Embedded',
     description: 'Arduino circuit that reads an LDR and switches two LEDs depending on ambient light.',
     tags: ['Arduino', 'C++', 'Sensors'],
-    repo: 'https://github.com/YOUR_USERNAME/photoresistor',
+    repo: '',
     live: '',
   },
   {
@@ -93,7 +91,7 @@ export const projects = [
     category: 'Database',
     description: 'Normalized a Netflix shows table to 1NF, 2NF and 3NF in MySQL Workbench with ERDs for each stage.',
     tags: ['MySQL', 'ERD', 'Normalization'],
-    repo: 'https://github.com/YOUR_USERNAME/netflix-normalization',
+    repo: '',
     live: '',
   },
 ]
